@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "MGnGZWkDr54=",
+  "success": true,
+  "projectFilePath": "c:\\Users\\Goncanur Uz\\Desktop\\workspace\\personal\\github\\ServerSentEventExample\\NET10ServerSentEventExample.API\\NET10ServerSentEventExample.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Goncanur Uz\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.2\\microsoft.aspnetcore.openapi.10.0.2.nupkg.sha512",
+    "C:\\Users\\Goncanur Uz\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
